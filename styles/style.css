@@ -74,13 +74,34 @@
   object-fit: cover;
 }
 
-.filter-2 { filter: grayscale(.85); }
-.filter-3 { filter: saturate(1.7); }
-.filter-4 { filter: hue-rotate(25deg); }
-.filter-5 { filter: invert(.16); }
-.filter-6 { filter: sepia(.65); }
-.filter-7 { filter: blur(2px); }
-.filter-8 { filter: brightness(1.14) contrast(1.2) saturate(.72); }
+.filter-2 {
+    filter: grayscale(.85); 
+
+}
+.filter-3 {
+    filter: saturate(1.7); 
+
+}
+.filter-4 {
+    filter: hue-rotate(25deg); 
+
+}
+.filter-5 { 
+    filter: invert(.16); 
+
+}
+.filter-6 {
+    filter: sepia(.65);
+
+}
+.filter-7 {
+    filter: blur(2px); 
+
+}
+.filter-8 {
+    filter: brightness(1.14) contrast(1.2) saturate(.72);
+
+}
 
 .card__label {
   position: absolute;
@@ -210,13 +231,28 @@
   margin-block-end: 30px;
 }
 
-.save-dialog .disk { flex: none; }
-.save-dialog__close { inline-size: 100%; padding: 12px; }
+.save-dialog .disk { 
+    flex: none; 
+
+}
+.save-dialog__close { 
+    inline-size: 100%; padding: 12px;
+
+}
 
 @media (width <= 400px) {
-  .save-button { flex-direction: column; }
-  .save-button .disk { inline-size: 28px; block-size: 28px; }
-  .save-dialog { padding-inline: 38px; }
+  .save-button {
+      flex-direction: column; 
+
+  }
+  .save-button .disk {
+      inline-size: 28px; block-size: 28px;
+
+  }
+  .save-dialog {
+      padding-inline: 38px;
+
+  }
 }
 
 @media (width < 375px) {
